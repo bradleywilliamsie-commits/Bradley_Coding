@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supermarket Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Supermarket Survey Form</h1>
+
+    <form id="form"></form> 
+        <div class="form-control">
+            <label for="name" id="label-name">Name</label>
+            <input type="text" id="name" placeholder="Enter your name" />
+        </div>
+        <div class="form-control">
+            <label for="email" id="label-email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" />
+        </div>
+        <div class="form-control">
+            <label for="age" id="label-age">Age</label>
+            <input type="text" id="age" placeholder="Enter your age" />
+        </div>
+        <div class="form-control">
+            <label for="role" id="label-role">How would you rate this supermarket?</label>
+            <select name="role" id="role">
+                <option value="mediocre">Mediocre</option>
+                <option value="good">Good</option>
+                <option value="great">Amazing</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        <div class="form-control">
+            <label for="role" id="label-role">How would you rate the quality of our products?</label>
+            <select name="role" id="role">
+                <option value="mediocre">Mediocre</option>
+                <option value="good">Good</option>
+                <option value="great">Amazing</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        <div class="form-control">
+            <label for="role" id="label-role">How would you rate the quality of our services (cashiers, stockers, etc.)?</label>
+            <select name="role" id="role">
+                <option value="mediocre">Mediocre</option>
+                <option value="good">Good</option>
+                <option value="great">Amazing</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        <div class="form-control">
+            <label>Would you recommend this supermarket to others?</label>
+            <label for="recommend-1">
+                <input type="radio" name="recommend" id="recommend-1">Yes
+            </label>
+            <label for="recommend-2">
+                <input type="radio" name="recommend" id="recommend-2">No
+            </label>
+            <label for="recommend-3">
+                <input type="radio" name="recommend" id="recommend-3">Maybe
+            </label>
+        </div>
+        <div class="form-control">
+            <label>Products you often buy
+                <small>(Check all that apply)</small>
+            </label>
+            <label for="inp-1">
+                <input type="checkbox" name="inp">Snacks (chips, biscuits)
+            </label>
+            <label for="inp-2">
+                <input type="checkbox" name="inp">Milk
+            </label>
+            <label for="inp-3">
+                <input type="checkbox" name="inp">Sauces
+            </label>
+            <label for="inp-4">
+                <input type="checkbox" name="inp">Vegetables
+            </label>
+            <label for="inp-5">
+                <input type="checkbox" name="inp">Fruits
+            </label>
+            <label for="inp-6">
+                <input type="checkbox" name="inp">Whole Foods
+            </label>
+            <label for="inp-7">
+                <input type="checkbox" name="inp">Meats
+            </label>
+            <label for="inp-8">
+                <input type="checkbox" name="inp">Fish
+            </label>
+            <label for="inp-9">
+                <input type="checkbox" name="inp">Daily use items (toilet paper, detergent, soap, etc.)
+            </label>
+            <label for="inp-10">
+                <input type="checkbox" name="inp">Other
+            </label>
+        </div>
+        <div class="form-control">
+            <label for="comment">Any comments or suggestions for our supermarket</label>
+            <textarea name="comment" id="comment" placeholder="Enter your comment here"></textarea>
+        </div>
+
+        <button type="submit" value="submit">Submit</button>
+</body>
+</html>
